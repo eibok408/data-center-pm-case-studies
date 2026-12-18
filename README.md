@@ -1,5 +1,9 @@
 # Data center and AI infrastructure: two program management case studies
 
+![Isometric 3D view of Hall B in Case 1, with seven of ten pods converted from old 10 kW racks to new 30 kW racks under a fixed 6 MW power cap](images/hall_b_3d.png)
+
+*Case 1, Hall B, week 7: seven of ten pods converted, all inside the same 6 MW feed.*
+
 This is a structured self-study of data center and AI infrastructure, done from a program management perspective. I built it to learn how these facilities get powered, cooled, built, and filled with GPUs, and what the program manager is responsible for along the way.
 
 It's organized as two fictional programs at one fictional company, written as the documents a program manager would produce: charters, integrated schedules, long-lead registers, risk registers, a decision memo, and status reports. Read a case folder in order and you read the program as it unfolded.
