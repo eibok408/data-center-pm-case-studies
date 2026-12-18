@@ -36,7 +36,7 @@ I set the high-level parameters for both cases, based on what I learned in my re
 
 ### Case 1 documents, in the order the program produced them
 
-1. [The problem](case_1_quincy_retrofit/00_the_problem.md) \[What I'm being asked to solve, and what I was handed\]
+1. [The problem](case_1_quincy_retrofit/00_the_problem.md) \[A summary of what I'm being asked to solve, and what I was handed\]
 2. [Assumptions and arithmetic](case_1_quincy_retrofit/01_assumptions_and_arithmetic.md) \[Every number, with the formulas needed to work the case\]
 3. [Program charter](case_1_quincy_retrofit/02_program_charter.md)
 4. [Integrated schedule](case_1_quincy_retrofit/03_integrated_schedule.md)
